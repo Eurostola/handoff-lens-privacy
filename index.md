@@ -1,7 +1,5 @@
 # Handoff Lens privacy notice
 
-This notice is a draft and remains subject to review.
-
 ## Data processed
 When a user requests a handoff, the action reads a Jira issue key, summary, status, assignee display name, due date, description, last-updated time and linked-issue data through the Jira API as that user. The agent uses the returned context to generate a response in Atlassian Rovo.
 
