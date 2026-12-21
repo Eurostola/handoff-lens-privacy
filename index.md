@@ -1,4 +1,4 @@
-# Handoff Lens privacy notice — draft
+# Handoff Lens privacy notice
 
 This notice is a draft and remains subject to review.
 
